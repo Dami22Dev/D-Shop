@@ -1,0 +1,89 @@
+prefix: "&#00D6FF&lSHOP &8| "
+
+gui:
+  title-main: "                 &#7A7A7A&nꜱʜᴏᴘ"
+  title-category: "&8{category}"
+  title-buy: "&8ʙᴜʏɪɴɢ ɪᴛᴇᴍ"
+
+  rows-main: 3
+  rows-category: 3
+  rows-buy: 3
+
+  border-material: "AIR"
+  border-name: "&r"
+
+  back:
+    material: "RED_SHULKER_BOX"
+    name: "&#FF0000ʙᴀᴄᴋ"
+    lore: []
+
+  prev-page:
+    material: "ARROW"
+    name: "&7ᴘʀᴇᴠɪᴏᴜꜱ ᴘᴀɢᴇ"
+    lore: []
+
+  next-page:
+    material: "ARROW"
+    name: "&7ɴᴇxᴛ ᴘᴀɢᴇ"
+    lore: []
+
+  confirm:
+    material: "LIME_CANDLE"
+    name: "&#18FF00ʙᴜʏ"
+    lore: []
+
+  cancel:
+    material: "RED_CANDLE"
+    name: "&#FF0000ᴄᴀɴᴄᴇʟ"
+    lore:
+      - "&7Klicke zum Abbrechen."
+
+  plus:
+    material: "LIME_STAINED_GLASS_PANE"
+    color: "&#00FF7F"
+
+  minus:
+    material: "RED_STAINED_GLASS_PANE"
+    color: "&#FF4444"
+  amount-display:
+    material: "TORCH"
+    name: "&#00FFFFᴀᴍᴏᴜᴛ: &8{amount}"
+    lore:
+      - "&7Total: &e{total}"
+      - "&7Per Item: &e{price}"
+
+  item-lore:
+    buy:
+      - ""
+      - "&7ʙᴜʏ ᴘʀɪᴄᴇ: &e{price}"
+    sell:
+      - "&7ꜱᴇʟʟ ᴘʀɪᴄᴇ: &e{price}"
+
+messages:
+  bought: "&aYou bought &e{amount}x {item} &afor &e{price}."
+  sold: "&aYou sold &e{amount}x {item} &afor &e{price}."
+  no-money: "&cYou don't have &e{price}."
+  no-items: "&cYou don't have any {item} to sell."
+  not-buyable: "&cThis item cannot be bought."
+  not-sellable: "&cThis item cannot be sold."
+  no-permission: "&cYou do not have permission."
+  reloaded: "&aThe shop has been reloaded."
+
+actionbar:
+  enabled: true
+  bought: "&aBought &e+{amount}x {item} &afor &e{price}"
+  sold: "&aSold &e{amount}x {item} &afor &e{price}"
+  no-money: "&cInsufficient funds! Needs: &e{price}"
+
+sounds:
+  enabled: true
+  volume: 1.0
+  pitch: 1.0
+  open: "BLOCK_CHEST_OPEN"
+  buy: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  sell: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  no-money: "ENTITY_VILLAGER_NO"
+  click: "UI_BUTTON_CLICK"
+
+economy:
+  currency-symbol: "$"

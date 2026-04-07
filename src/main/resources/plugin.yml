@@ -1,0 +1,21 @@
+name: dShop
+version: '1.0.0'
+main: de.dami22.dShop.DShop
+api-version: 1.19
+authors: [dami22]
+description: "A fully configurable GUI shop plugin"
+depend: [Vault]
+
+commands:
+  shop:
+    description: "Öffnet den Shop"
+    usage: "/shop [reload]"
+    permission: dshop.use
+
+permissions:
+  dshop.use:
+    description: "Erlaubt das Öffnen des Shops"
+    default: true
+  dshop.reload:
+    description: "Erlaubt /shop reload"
+    default: op

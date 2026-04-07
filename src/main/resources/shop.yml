@@ -1,0 +1,285 @@
+categories:
+
+  shop:
+    name: "&7ʙʟᴏᴄᴋꜱ"
+    icon: "OAK LOG"
+    slot: 11
+    items:
+      sand:
+        material: SAND
+        name: "&7Sand"
+        buy-price: 5
+        sell-price: 2
+        slot: 0
+      gravel:
+        material: GRAVEL
+        name: "&7Gravel"
+        buy-price: 5
+        sell-price: 2
+        slot: 1
+      dirt:
+        material: DIRT
+        name: "&7Dirt"
+        buy-price: 3
+        sell-price: 1
+        slot: 2
+      stone:
+        material: STONE
+        name: "&7Stone"
+        buy-price: 3
+        sell-price: 1
+        slot: 4
+      connled_deepslate:
+        material: COBBLED_DEEPSLATE
+        name: "&7Cobbled Deepslate"
+        buy-price: 3
+        sell-price: 1
+        slot: 5
+      pale_oak_log:
+        material: PALE_OAK_LOG
+        name: "&7Pale Oak log"
+        buy-price: 3
+        sell-price: 1
+        slot: 6
+      cherry_log:
+        material: CHERRY_LOG
+        name: "&7Cherry Log"
+        buy-price: 3
+        sell-price: 1
+        slot: 7
+
+
+
+
+
+  end:
+    name: "&7ᴇɴᴅ"
+    icon: "END_PORTAL_FRAME"
+    slot: 12
+    items:
+      ender_chest:
+        material: ENDER_CHEST
+        name: "&7Ender Chest"
+        buy-price: 5000
+        sell-price: -1
+        slot: 0
+      ender_pearl:
+        material: ENDER_PEARL
+        name: "&7Ender Pearl"
+        buy-price: 80
+        sell-price: 40
+        slot: 1
+      chorus_fruit:
+        material: CHORUS_FRUIT
+        name: "&7Chorus Fruit"
+        buy-price: 50
+        sell-price: 20
+        slot: 2
+      purpur_block:
+        material: PURPUR_BLOCK
+        name: "&7Purpur Block"
+        buy-price: 60
+        sell-price: 25
+        slot: 3
+      end_stone:
+        material: END_STONE
+        name: "&7End Stone"
+        buy-price: 30
+        sell-price: 10
+        slot: 4
+      shulker_box:
+        material: SHULKER_BOX
+        name: "&7Shulker Box"
+        buy-price: 500
+        sell-price: 200
+        slot: 5
+      ender_eye:
+        material: ender_eye
+        name: "&7Eye of Ender"
+        buy-price: 500
+        sell-price: 200
+        slot: 6
+
+  nether:
+    name: "&7ɴᴇᴛʜᴇʀ"
+    icon: "NETHER_BRICKS"
+    slot: 13
+    items:
+      nether_wart:
+        material: NETHER_WART
+        name: "&7Nether Wart"
+        buy-price: 20
+        sell-price: 8
+        slot: 0
+      blaze_rod:
+        material: BLAZE_ROD
+        name: "&7Blaze Rod"
+        buy-price: 50
+        sell-price: 20
+        slot: 1
+      glowstone:
+        material: GLOWSTONE
+        name: "&7Glowstone"
+        buy-price: 40
+        sell-price: 15
+        slot: 2
+      quartz:
+        material: QUARTZ
+        name: "&7Nether Quartz"
+        buy-price: 15
+        sell-price: 6
+        slot: 3
+      golden_apple:
+        material: GOLDEN_APPLE
+        name: "&7Golden Apple"
+        buy-price: 200
+        sell-price: 80
+        slot: 4
+      chorus_plant:
+        material: CHORUS_PLANT
+        name: "&7Chorus Plant"
+        buy-price: 30
+        sell-price: 10
+        slot: 5
+      netherrack:
+        material: NETHERRACK
+        name: "&7Netherrack"
+        buy-price: 30
+        sell-price: 10
+        slot: 6
+
+  gear:
+    name: "&7ɢᴇᴀʀ"
+    icon: "DIAMOND_CHESTPLATE"
+    slot: 14
+    items:
+      skull:
+        material: PLAYER_HEAD
+        name: "&7Player Head"
+        buy-price: 500
+        sell-price: -1
+        slot: 0
+      pumpkin:
+        material: CARVED_PUMPKIN
+        name: "&7Carved Pumpkin"
+        buy-price: 100
+        sell-price: 40
+        slot: 1
+      potion:
+        material: POTION
+        name: "&7Potion"
+        buy-price: 150
+        sell-price: 60
+        slot: 2
+      fire_charge:
+        material: FIRE_CHARGE
+        name: "&7Fire Charge"
+        buy-price: 80
+        sell-price: 30
+        slot: 3
+      shield:
+        material: SHIELD
+        name: "&7Shield"
+        buy-price: 200
+        sell-price: 80
+        slot: 4
+        enchantments:
+          unbreaking: 3
+      stick:
+        material: STICK
+        name: "&7Stick"
+        buy-price: 10
+        sell-price: 3
+        slot: 5
+      diamond_sword:
+        material: DIAMOND_SWORD
+        name: "&7Diamond Sword"
+        buy-price: 2000
+        sell-price: 800
+        slot: 6
+      diamond_helmet:
+        material: DIAMOND_HELMET
+        name: "&7Diamond Helmet"
+        buy-price: 1500
+        sell-price: 600
+        slot: 7
+        enchantments:
+          unbreaking: 3
+      diamond_chestplate:
+        material: DIAMOND_CHESTPLATE
+        name: "&7Diamond Chestplate"
+        buy-price: 2500
+        sell-price: 1000
+        slot: 8
+        enchantments:
+          unbreaking: 3
+      diamond_leggings:
+        material: DIAMOND_LEGGINGS
+        name: "&7Diamond Leggings"
+        buy-price: 2000
+        sell-price: 800
+        slot: 9
+        enchantments:
+          unbreaking: 3
+      diamond_boots:
+        material: DIAMOND_BOOTS
+        name: "&7Diamond Boots"
+        buy-price: 1200
+        sell-price: 480
+        slot: 10
+        enchantments:
+          unbreaking: 3
+      bow:
+        material: BOW
+        name: "&7Bow"
+        buy-price: 300
+        sell-price: 120
+        slot: 11
+
+  food:
+    name: "&7ꜰᴏᴏᴅ"
+    icon: "APPLE"
+    slot: 15
+    items:
+      sweet_berries:
+        material: SWEET_BERRIES
+        name: "&7Sweet Berries"
+        buy-price: 5
+        sell-price: 2
+        slot: 0
+      cookie:
+        material: COOKIE
+        name: "&7Cookie"
+        buy-price: 8
+        sell-price: 3
+        slot: 1
+      carrot:
+        material: CARROT
+        name: "&7Carrot"
+        buy-price: 6
+        sell-price: 2
+        slot: 2
+      potato:
+        material: POTATO
+        name: "&7Potato"
+        buy-price: 5
+        sell-price: 2
+        slot: 3
+      bread:
+        material: BREAD
+        name: "&7Bread"
+        buy-price: 10
+        sell-price: 4
+        slot: 4
+      porkchop:
+        material: PORKCHOP
+        name: "&7Raw Porkchop"
+        buy-price: 12
+        sell-price: 5
+        slot: 5
+      golden_carrot:
+        material: GOLDEN_CARROT
+        name: "&7Golden Carrot"
+        buy-price: 80
+        sell-price: 30
+        slot: 6
